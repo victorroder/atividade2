@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="container py-5 text-center">
+  <h1>Bem-vindo ao Catálogo de Filmes</h1>
+  <p>Use o catálogo para buscar filmes pela OMDB API.</p>
+  <a href="{{ url_for('catalogo') }}" class="btn btn-primary btn-lg">Ver Catálogo</a>
+</div>
+{% endblock %}
